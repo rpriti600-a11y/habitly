@@ -38,6 +38,11 @@ initial-scale=1.0">
         </section>
         <section id="about" class="habits">
         <h2>📅My Daily Habits</h2>
+    <div class="habit-form">
+        <input id="habitInput" type="text" placeholder="Enter a new habit">
+        <input id="habitMinutes" type="number" min="1" placeholder="30">
+        <button id="addHabitBtn" type="button">Add Habit</button>
+    </div>
     <div class="stats-card">
             <h3>📖Reading</h3>
             <p>30 Minutes Daily</p>
@@ -58,6 +63,7 @@ initial-scale=1.0">
             <h3>📓Journaling</h3>
             <p>15 Minutes Daily</p>
         </div>
+        <div id="habits-container"></div>
         </section>
         <section class="weekly">
             <h2>📅This week's Progress</h2>
@@ -94,10 +100,15 @@ initial-scale=1.0">
             </div>
             </section>
             <section id="tips">
+    <h2>✨Daily Quote</h2>
+    <div class="quote-card" aria-live="polite">
+        <p id="quote-text">Loading your daily quote...</p>
+        <p id="quote-author"></p>
+        <button id="new-quote-btn" type="button">New Quote</button>
+    </div>
     <h2>💡Daily Tips</h2>
     <p>Start small and stay consistent!</p>
-</section>
-
+    </section>
 <section id="contact">
     <h2>✉️Contact</h2>
     <p>Contact us for any queries.</p>
