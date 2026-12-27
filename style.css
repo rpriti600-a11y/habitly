@@ -58,6 +58,12 @@ main>section.stats:nth-of-type(2){
 .habits h2{
     width: 100%;
 }
+.habit-form {
+    width: 100%;
+}
+#habits-container {
+    display: contents;
+}
 .weekly{
     padding: 10px;
     margin-top: 10px;
